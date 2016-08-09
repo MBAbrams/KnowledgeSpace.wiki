@@ -1,8 +1,8 @@
 ## 1) Layer 5 Pyramidal Neuron model
- - Actor: computational neuroscientist
- - I want to: build a layer V pyramidal cell 
- - I need: morphology, electrophysiology, ion channel models, literature on other properties, existing models, and gene     expression data
- - I expect to: start by searching-layer V pyramidal cell, tools to drill down to locate available data, find a summary of what is known about layer V pyramidal cell, and annotate literature
+ - **Actor:** computational neuroscientist
+ - **I want to:** build a layer V pyramidal cell 
+ - **I need:** morphology, electrophysiology, ion channel models, literature on other properties, existing models, and gene     expression data
+ - **I expect to:** start by searching-layer V pyramidal cell, tools to drill down to locate available data, find a summary of what is known about layer V pyramidal cell, and annotate literature
 
 
 
