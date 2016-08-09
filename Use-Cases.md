@@ -7,7 +7,13 @@
 
 
 ## 2) I want to cite data in the dataspace to support something in a summary or a discussion section.
- - Actor
- - I want to
- - I need
+ - **Actor:**
+ - **I want to:**
+ - **I need:**
 
+
+
+## 3) Student use case
+ - **Actor:**
+ - **I want to:**
+ - **I need:**
